@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuy On The Hill — Nuy Valley, Western Cape</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo" onclick="showPage('home')">Nuy on the Hill</a>
+  <ul class="nav-links">
+    <li><a href="#about" onclick="event.preventDefault(); showPage('home'); setTimeout(()=>document.getElementById('about').scrollIntoView({behavior:'smooth'}),100)">Our Story</a></li>
+    <li><a href="#menu" onclick="event.preventDefault(); showPage('home'); setTimeout(()=>document.getElementById('menu').scrollIntoView({behavior:'smooth'}),100)">Menu</a></li>
+    <li><a href="#wine" onclick="event.preventDefault(); showPage('home'); setTimeout(()=>document.getElementById('wine').scrollIntoView({behavior:'smooth'}),100)">Wine</a></li>
+    <li><a href="#" onclick="event.preventDefault(); showPage('page2')">Events</a></li>
+  </ul>
+  <a href="#" class="nav-reserve" onclick="event.preventDefault(); showPage('page2'); setTimeout(()=>document.getElementById('reserve').scrollIntoView({behavior:'smooth'}),100)">Reserve a Table</a>
+</nav>
+
+<!-- ═══════════════════ PAGE 1 ═══════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Nuy Valley · Western Cape · Est. 2015</p>
+      <h1 class="hero-title">Nuy on<br><em>the Hill</em></h1>
+      <div class="hero-divider"></div>
+      <p class="hero-tagline">Where fine wine meets breathtaking views</p>
+      <div class="hero-cta">
+        <a href="#" class="btn-primary" onclick="event.preventDefault(); document.getElementById('about').scrollIntoView({behavior:'smooth'})">Discover More</a>
+        <a href="#" class="btn-ghost" onclick="event.preventDefault(); showPage('page2'); setTimeout(()=>document.getElementById('reserve').scrollIntoView({behavior:'smooth'}),100)">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-image-wrap">
+        <div class="about-image-accent"></div>
+        <img class="about-image"
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80"
+          alt="Nuy on the Hill dining room" />
+        <div class="about-badge">
+          <span class="year">2015</span>
+          <span class="year-label">Founded</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-label">Our Story</p>
+        <div class="ornament">
+          <div class="ornament-line"></div>
+          <div class="ornament-diamond"></div>
+          <div class="ornament-line"></div>
+        </div>
+        <h2>A Hillside Retreat<br>in the <em>Nuy Valley</em></h2>
+        <p>Perched on a gentle rise along the R60 between Worcester and Robertson, Nuy on the Hill was born from a simple desire — to share the celebrated wines of Nuy Winery with the world, paired with food worthy of the magnificent valley views.</p>
+        <p>Wood and stone elements echo the natural landscape, while floor-to-ceiling windows frame vineyards stretching across the valley below. Every detail — from the hand-selected ingredients to the warmth of our service — reflects a deep pride in this remarkable corner of the Western Cape.</p>
+        <p>Whether you are lingering over a long lunch on the sun-drenched patio, warming yourself beside the fireplace, or discovering our award-winning wines in the tasting room, we invite you to slow down and savour the moment.</p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <div class="stat-number">4.6</div>
+            <div class="stat-label">Google Rating</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">4.4k+</div>
+            <div class="stat-label">Reviews</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">130</div>
+            <div class="stat-label">Event Guests</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">60+</div>
+            <div class="stat-label">Years of Wine</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE STRIP -->
+  <section id="experience">
+    <div class="experience-inner">
+      <div class="exp-item">
+        <div class="exp-icon">🍷</div>
+        <div class="exp-title">Wine Tasting</div>
+        <div class="exp-desc">Complimentary tastings of Nuy's celebrated Inspiration, Mastery & Legacy ranges</div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-icon">🍕</div>
+        <div class="exp-title">Wood-Fired Kitchen</div>
+        <div class="exp-desc">Artisan pizzas, tapas, steaks and traditional dishes with a modern twist</div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-icon">🌿</div>
+        <div class="exp-title">Valley Views</div>
+        <div class="exp-desc">Breathtaking panoramas across Nuy Valley vineyards from the patio and restaurant</div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-icon">🛍</div>
+        <div class="exp-title">Deli & Gift Shop</div>
+        <div class="exp-desc">Freshly baked goods, artisanal preserves, specialty coffees and curated local gifts</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="menu-inner">
+      <div class="menu-header">
+        <p class="section-label">The Kitchen</p>
+        <div class="ornament" style="justify-content:center;">
+          <div class="ornament-line"></div>
+          <div class="ornament-diamond"></div>
+          <div class="ornament-line"></div>
+        </div>
+        <h2>Crafted with Passion</h2>
+        <p>Our menu changes with the seasons, always celebrating the finest local produce. Below is a selection of beloved favourites.</p>
+      </div>
+      <div class="menu-tabs">
+        <button class="tab-btn active" onclick="switchTab(event,'breakfast')">Breakfast</button>
+        <button class="tab-btn" onclick="switchTab(event,'mains')">Mains</button>
+        <button class="tab-btn" onclick="switchTab(event,'wood-fired')">Wood-Fired</button>
+        <button class="tab-btn" onclick="switchTab(event,'tapas')">Tapas</button>
+      </div>
+
+      <div class="menu-panel active" id="tab-breakfast">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Nuy Breakfast</div>
+            <div class="menu-item-desc">Free-range eggs, smoked bacon, roasted tomato, sautéed mushrooms and toast</div>
+          </div>
+          <div class="menu-item-price">R145</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Salmon Eggs Benedict</div>
+            <div class="menu-item-desc">Poached eggs and smoked salmon on toasted sourdough with hollandaise</div>
+          </div>
+          <div class="menu-item-price">R165</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Roosterkoek & Salmon</div>
+            <div class="menu-item-desc">Chive cream cheese, smoked trout, red onion, cucumber, poached egg, rocket</div>
+          </div>
+          <div class="menu-item-price">R155</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">The Cowboy</div>
+            <div class="menu-item-desc">Cheesy hash browns, scrambled egg, crispy bacon, seasonal avocado, spring onion</div>
+          </div>
+          <div class="menu-item-price">R150</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Breakfast Burger</div>
+            <div class="menu-item-desc">Nuy-style beef patty, fried egg, tomato, cheddar, streaky bacon and fries</div>
+          </div>
+          <div class="menu-item-price">R160</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Fresh Fruit & Yoghurt</div>
+            <div class="menu-item-desc">Seasonal stone fruits, berry compote, granola and honey from the valley</div>
+          </div>
+          <div class="menu-item-price">R95</div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-mains">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Chicken Schnitzel</div>
+            <div class="menu-item-desc">Crispy free-range chicken, green peppercorn or Muscadel mushroom sauce, choice of starch</div>
+          </div>
+          <div class="menu-item-price">R195</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Nuy Valley Steak</div>
+            <div class="menu-item-desc">300g sirloin, hand-cut chips, roasted tomato, grilled mushroom, sauce of your choice</div>
+          </div>
+          <div class="menu-item-price">R295</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Lamb Pasta</div>
+            <div class="menu-item-desc">Slow-braised Karoo lamb, house-made pappardelle, roasted red peppers, gremolata</div>
+          </div>
+          <div class="menu-item-price">R215</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Hake & Chips</div>
+            <div class="menu-item-desc">Beer-battered West Coast hake, thick-cut chips, tartare sauce, lemon</div>
+          </div>
+          <div class="menu-item-price">R185</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Vegetarian Bowl</div>
+            <div class="menu-item-desc">Roasted seasonal vegetables, quinoa, house hummus, pickled red onion, dukkah</div>
+          </div>
+          <div class="menu-item-price">R155</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Crème Brûlée</div>
+            <div class="menu-item-desc">Classic vanilla custard, caramelised sugar crust, seasonal berry coulis</div>
+          </div>
+          <div class="menu-item-price">R95</div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-wood-fired">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Bacon Royal</div>
+            <div class="menu-item-desc">Smoked bacon, feta crumble, creamy avocado, red onion, mozzarella</div>
+          </div>
+          <div class="menu-item-price">R175</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Roast Lamb</div>
+            <div class="menu-item-desc">Baby tomato, smoked paprika, mozzarella, horseradish, Dijon mustard</div>
+          </div>
+          <div class="menu-item-price">R185</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">BBQ Chicken</div>
+            <div class="menu-item-desc">Slow-smoked chicken, caramelised onion, jalapeño, cheddar, house BBQ sauce</div>
+          </div>
+          <div class="menu-item-price">R170</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Margherita Classica</div>
+            <div class="menu-item-desc">San Marzano tomato, hand-torn buffalo mozzarella, fresh basil, extra-virgin olive oil</div>
+          </div>
+          <div class="menu-item-price">R145</div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-tapas">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Butter Chicken Spring Rolls</div>
+            <div class="menu-item-desc">Crispy spring rolls, spiced butter chicken filling, cucumber-mint raita</div>
+          </div>
+          <div class="menu-item-price">R85</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Bitterballen</div>
+            <div class="menu-item-desc">Dutch-style beef ragout croquettes, Dijon mustard dipping sauce</div>
+          </div>
+          <div class="menu-item-price">R80</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Cheese & Charcuterie</div>
+            <div class="menu-item-desc">Seasonal selection of local and imported cheeses, cured meats, pickles and artisan crackers</div>
+          </div>
+          <div class="menu-item-price">R195</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Fresh Oysters</div>
+            <div class="menu-item-desc">Half-dozen Knysna oysters, red wine mignonette, lemon, tabasco</div>
+          </div>
+          <div class="menu-item-price">R120</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="views">
+    <div class="views-header">
+      <p class="section-label">The Setting</p>
+      <div class="ornament" style="justify-content:center;">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line"></div>
+      </div>
+      <h2>A View Like No Other</h2>
+      <p>Breathtaking panoramas of the Nuy Valley vineyards, enjoyed from our sun-bathed patio or through floor-to-ceiling windows.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1470158499416-75be9aa0c4db?w=900&q=80" alt="Vineyard valley view" />
+        <div class="gallery-caption">The Valley View</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Restaurant interior" />
+        <div class="gallery-caption">The Dining Room</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80" alt="Wine tasting" />
+        <div class="gallery-caption">Wine Tasting Room</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="Wood-fired pizza" />
+        <div class="gallery-caption">Wood-Fired Kitchen</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Outdoor patio" />
+        <div class="gallery-caption">The Patio</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WINE -->
+  <section id="wine">
+    <div class="wine-inner">
+      <div class="wine-text">
+        <p class="section-label">Nuy Winery</p>
+        <div class="ornament">
+          <div class="ornament-line" style="background:rgba(184,149,90,0.4);"></div>
+          <div class="ornament-diamond"></div>
+          <div class="ornament-line" style="background:rgba(184,149,90,0.4);"></div>
+        </div>
+        <h2>Six Decades of<br><em>Winemaking Heritage</em></h2>
+        <p>Founded in 1963, Nuy Winery has cultivated one of South Africa's most beloved wine stories. Their first vintage was released in 1978 — a case of twelve bottles sold for R9. Today, those same vineyards produce wines of extraordinary character and complexity.</p>
+        <p>At Nuy on the Hill, every bottle tells that story. Our tasting room invites you to journey through the complete range, guided by our knowledgeable team.</p>
+        <div class="wine-ranges">
+          <div class="wine-range">
+            <div class="wine-range-dot"></div>
+            <div class="wine-range-info">
+              <div class="wine-range-name">The Inspiration Range</div>
+              <div class="wine-range-desc">Chenin Blanc · Sauvignon Blanc · Shiraz · Cabernet Sauvignon · Muscadel Sparkling</div>
+            </div>
+          </div>
+          <div class="wine-range">
+            <div class="wine-range-dot"></div>
+            <div class="wine-range-info">
+              <div class="wine-range-name">The Mastery Range</div>
+              <div class="wine-range-desc">Chardonnay · Shiraz · Cabernet Sauvignon · Pinotage</div>
+            </div>
+          </div>
+          <div class="wine-range">
+            <div class="wine-range-dot"></div>
+            <div class="wine-range-info">
+              <div class="wine-range-name">The Legacy Range</div>
+              <div class="wine-range-desc">White & Red Blends · Maiden MCC · Celebrated Muscadel · Potstill Brandy</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wine-image-side">
+        <div class="wine-image-border"></div>
+        <img class="wine-image"
+          src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=700&q=80"
+          alt="Wine tasting at Nuy" />
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-home -->
+
+<!-- ═══════════════════ PAGE 2 ═══════════════════ -->
+<div class="page" id="page-page2">
+
+  <!-- EVENTS HERO -->
+  <section style="height:55vh; position:relative; display:flex; align-items:center; justify-content:center; overflow:hidden;">
+    <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(61,43,31,0.6) 0%,rgba(61,43,31,0.4) 60%,rgba(61,43,31,0.8) 100%), url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1800&q=80') center/cover no-repeat;"></div>
+    <div style="position:relative;text-align:center;color:var(--white);padding:2rem;animation:fadeUp 1.2s ease both;">
+      <p class="hero-eyebrow" style="margin-bottom:1.2rem;">Celebrations & Experiences</p>
+      <h1 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(3rem,7vw,5.5rem);line-height:1.1;margin-bottom:1rem;">Events <em style="font-style:italic;color:var(--gold-light);">&amp; Functions</em></h1>
+      <div style="width:60px;height:1px;background:var(--gold);margin:0 auto 1.5rem;"></div>
+      <p style="font-weight:200;font-size:0.85rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(253,250,246,0.6);">Make your occasion extraordinary</p>
+    </div>
+  </section>
+
+  <!-- EVENTS SECTION -->
+  <section id="events">
+    <div class="events-inner">
+      <div class="events-header">
+        <p class="section-label">What We Offer</p>
+        <div class="ornament" style="justify-content:center;">
+          <div class="ornament-line"></div>
+          <div class="ornament-diamond"></div>
+          <div class="ornament-line"></div>
+        </div>
+        <h2>Moments Worth Celebrating</h2>
+        <p>From intimate wine pairings to grand celebrations, Nuy on the Hill provides the perfect setting and the expertise to make every occasion unforgettable.</p>
+      </div>
+      <div class="events-grid">
+        <div class="event-card">
+          <div class="event-number">01</div>
+          <div class="event-title">Weddings</div>
+          <div class="event-desc">Exchange vows against the magnificent backdrop of the Nuy Valley vineyards. Our dedicated team, led by Executive Chef Chris Vorster, will craft a bespoke menu for your celebration.</div>
+          <div class="event-detail">Up to 130 guests · Indoor & Outdoor · Dance floor available</div>
+        </div>
+        <div class="event-card">
+          <div class="event-number">02</div>
+          <div class="event-title">Private Functions</div>
+          <div class="event-desc">Corporate events, milestone birthdays, family gatherings — our team handles every detail. Design your own menu and experience a truly personalised affair on the hill.</div>
+          <div class="event-detail">Custom menus · Full venue hire · AV available</div>
+        </div>
+        <div class="event-card">
+          <div class="event-number">03</div>
+          <div class="event-title">Wine Pairing Evenings</div>
+          <div class="event-desc">Join us on the first Wednesday of every month for a special pizza evening. Regular tasting events showcase the complete Nuy range alongside perfectly matched dishes.</div>
+          <div class="event-detail">Monthly events · Wine & brandy tastings · Groups welcome</div>
+        </div>
+      </div>
+      <div style="background:var(--white);padding:3rem 2.5rem;text-align:center;margin-top:2px;">
+        <p style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:300;color:var(--brown);margin-bottom:0.5rem;font-style:italic;">"We would love to make your special celebrations extra special."</p>
+        <p style="font-size:0.75rem;font-weight:300;color:var(--stone);letter-spacing:0.12em;">— Danette Thompson, Owner</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section id="reserve">
+    <div class="reserve-inner">
+      <p class="section-label" style="text-align:center;">Reservations</p>
+      <div class="ornament" style="justify-content:center;">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line"></div>
+      </div>
+      <h2>Reserve Your<br><em>Table on the Hill</em></h2>
+      <p>Book your place at one of the Western Cape's most celebrated dining destinations. We recommend reserving in advance — our tables fill quickly.</p>
+
+      <div class="reserve-form">
+        <div class="form-field">
+          <label for="fname">First Name</label>
+          <input type="text" id="fname" placeholder="Jane" />
+        </div>
+        <div class="form-field">
+          <label for="lname">Last Name</label>
+          <input type="text" id="lname" placeholder="Smith" />
+        </div>
+        <div class="form-field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="jane@example.com" />
+        </div>
+        <div class="form-field">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="+27 23 347 0272" />
+        </div>
+        <div class="form-field">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" />
+        </div>
+        <div class="form-field">
+          <label for="time">Preferred Time</label>
+          <select id="time">
+            <option value="">Select a time</option>
+            <option>09:00 — Breakfast</option>
+            <option>10:00 — Breakfast</option>
+            <option>11:00 — Brunch / Lunch</option>
+            <option>12:00 — Lunch</option>
+            <option>13:00 — Lunch</option>
+            <option>14:00 — Lunch</option>
+            <option>15:00 — Late Lunch</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="guests">Number of Guests</label>
+          <select id="guests">
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option selected>4 Guests</option>
+            <option>5 Guests</option>
+            <option>6+ Guests — please call us</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="occasion">Occasion</label>
+          <select id="occasion">
+            <option>Casual Dining</option>
+            <option>Wine Tasting</option>
+            <option>Birthday</option>
+            <option>Anniversary</option>
+            <option>Business Lunch</option>
+            <option>Private Function</option>
+            <option>Wedding Enquiry</option>
+          </select>
+        </div>
+        <div class="form-field full">
+          <label for="notes">Special Requests or Dietary Requirements</label>
+          <textarea id="notes" placeholder="Let us know about any allergies, dietary needs or special arrangements…"></textarea>
+        </div>
+      </div>
+      <button class="form-submit" onclick="submitForm()">Confirm Reservation</button>
+
+      <div class="reserve-info">
+        <div class="info-item">
+          <div class="info-title">Opening Hours</div>
+          <div class="info-detail">
+            Mon – Fri: 09:00 – 17:00<br>
+            Sat – Sun: 09:00 – 16:00<br>
+            Public Holidays: 09:00 – 16:00<br>
+            Kitchen closes 30 min earlier
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-title">Contact</div>
+          <div class="info-detail">
+            +27 23 347 0272<br>
+            onthehill@nuywinery.co.za<br><br>
+            R60, Nuy Valley<br>
+            Between Worcester & Robertson
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-title">Good to Know</div>
+          <div class="info-detail">
+            Pet-friendly outdoor seating<br>
+            Children's playground on site<br>
+            Ample complimentary parking<br>
+            Functions for up to 130 guests
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-page2 -->
+
+<!-- FOOTER (shared) -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">Nuy on the Hill</div>
+      <div class="footer-tagline-text">
+        A hilltop restaurant and wine<br>tasting destination in the beautiful<br>Nuy Valley, Western Cape.
+      </div>
+    </div>
+    <div>
+      <div class="footer-nav-title">Navigate</div>
+      <ul class="footer-nav-links">
+        <li><a href="#" onclick="showPage('home'); window.scrollTo(0,0)">Home</a></li>
+        <li><a href="#" onclick="showPage('home'); setTimeout(()=>document.getElementById('about').scrollIntoView({behavior:'smooth'}),100)">Our Story</a></li>
+        <li><a href="#" onclick="showPage('home'); setTimeout(()=>document.getElementById('menu').scrollIntoView({behavior:'smooth'}),100)">Menu</a></li>
+        <li><a href="#" onclick="showPage('home'); setTimeout(()=>document.getElementById('wine').scrollIntoView({behavior:'smooth'}),100)">Wine & Tasting</a></li>
+        <li><a href="#" onclick="showPage('page2')">Events & Functions</a></li>
+        <li><a href="#" onclick="showPage('page2'); setTimeout(()=>document.getElementById('reserve').scrollIntoView({behavior:'smooth'}),100)">Reserve a Table</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-nav-title">Visit Us</div>
+      <ul class="footer-nav-links" style="gap:0.5rem;">
+        <li><a href="#">R60, Nuy Valley</a></li>
+        <li><a href="#">Between Worcester & Robertson</a></li>
+        <li><a href="#">Western Cape, South Africa</a></li>
+        <li style="margin-top:0.75rem;"><a href="tel:+27233470272">+27 23 347 0272</a></li>
+        <li><a href="mailto:onthehill@nuywinery.co.za">onthehill@nuywinery.co.za</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2015 Nuy on the Hill · Nuy Winery · All rights reserved</div>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+</body>
+<script src="script.js"></script>
+</html>
